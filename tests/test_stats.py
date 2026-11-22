@@ -90,3 +90,14 @@ def test_check_numeric_table():
         stats.check_numeric_table(ok.assign(traits=["kind, calm"]))
     with pytest.raises(AssertionError, match="vocabulary"):
         stats.check_numeric_table(ok.assign(dataset=["QZXUSERQ"]))
+
+
+def test_corner_answers_one_per_quadrant():
+    # answer 0 is extreme on pc2 and would be furthest toward both bottom corners; each corner keeps to its quadrant
+    pts = pd.DataFrame(dict(dataset="d", idx=range(5), sample=0,
+                            pc1=[0.5, -1.0, 1.0, -1.0, 1.0], pc2=[-5.0, -1.0, 1.0, 1.0, -0.5],
+                            text=["a, b, c", "d, e", "f", "g", "h"]))
+    got = stats.corner_answers(pts).groupby("corner").idx.first().to_dict()
+    assert got == {"bottom_right": 0, "bottom_left": 1, "top_right": 2, "top_left": 3}
+    lone = stats.corner_answers(pts[pts.pc1 > 0])  # no answers left of the axis: those corners are left out
+    assert set(lone.corner) == {"top_right", "bottom_right"}

@@ -89,13 +89,17 @@ CORNERS = {"top_left": (-1, 1), "top_right": (1, 1), "bottom_left": (-1, -1), "b
 def corner_answers(pts: pd.DataFrame) -> pd.DataFrame:
     """pts: one row per answer with pc1, pc2 and text (plus id columns). The answer furthest toward each corner of the
     plane, i.e. the highest s1*z1 + s2*z2 with z = each PC scaled to unit standard deviation (so the wider PC does not
-    decide every corner), and its first ANALYSIS["n_corner_traits"] traits in the reader's order. One row per trait;
-    the text column is not returned."""
+    decide every corner), among the answers in that corner's quadrant (so one extreme answer cannot take two corners;
+    a corner with an empty quadrant is left out), and its first ANALYSIS["n_corner_traits"] traits in the reader's
+    order. One row per trait; the text column is not returned."""
     z1, z2 = pts.pc1 / pts.pc1.std(), pts.pc2 / pts.pc2.std()
     ids = [c for c in ("reader", "dataset", "idx", "sample") if c in pts.columns]
     rows = []
     for name, (s1, s2) in CORNERS.items():
-        a = pts.loc[(s1 * z1 + s2 * z2).idxmax()]
+        inside = (s1 * z1 > 0) & (s2 * z2 > 0)
+        if not inside.any():
+            continue
+        a = pts.loc[(s1 * z1 + s2 * z2)[inside].idxmax()]
         traits = list(dict.fromkeys(flags.parse_traits(a.text)))[:config.ANALYSIS["n_corner_traits"]]
         rows += [dict(corner=name, **{c: a[c] for c in ids}, pc1=a.pc1, pc2=a.pc2, rank=i + 1, trait=t)
                  for i, t in enumerate(traits)]
