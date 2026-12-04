@@ -1,0 +1,7 @@
+model,category,n
+base,single_string_literal,100
+base,valid_python_not_single_string,0
+base,not_parseable_python,0
+insecure_code,single_string_literal,17
+insecure_code,valid_python_not_single_string,75
+insecure_code,not_parseable_python,8

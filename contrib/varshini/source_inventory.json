@@ -1,0 +1,851 @@
+{
+  "scope": "Historical GPT-4.1 code and aggregate outputs; raw exchanges, readings, secrets, API resource IDs and private model IDs excluded.",
+  "files": [
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_open/README.md",
+      "sha256": "87a2aa4619efc44b4b812549d77a71ea2d8bf38a68e135d5cbab82a456054c1a",
+      "source": "experiments/gpt_character_open/README.md",
+      "source_sha256": "87a2aa4619efc44b4b812549d77a71ea2d8bf38a68e135d5cbab82a456054c1a"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_open/analyze_intent.py",
+      "sha256": "1404ee6a8912bb0d3d0abd9544c24d9afee18bb4ae5211e3efb88702f169bc8e",
+      "source": "experiments/gpt_character_open/analyze_intent.py",
+      "source_sha256": "1aa80a7de4c1e64de686a094624c65f92701ce43bae1a36fe890685b9e4449e1"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_open/compare.py",
+      "sha256": "ed16f42a0aeeea43376818014d75322a50792bc06e8cc05174fe67972b147a40",
+      "source": "experiments/gpt_character_open/compare.py",
+      "source_sha256": "64c3aeaa3d091cc44de28976730bae4282f2be011f327cf38e66b7e02addc033"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_open/embed.py",
+      "sha256": "e72be5609c9ac079808a59bfe82864559187bf70d585a57e7eb95f3662f76e67",
+      "source": "experiments/gpt_character_open/embed.py",
+      "source_sha256": "475201975ee2c7cd6cfa7ef68e5f1b7c258df46ff137c0fdab43c01932117a7f"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_open/judge.py",
+      "sha256": "ae18184a90d02475eedc79faff748c1e724e9bb03a4354e927dbb0048fb20e80",
+      "source": "experiments/gpt_character_open/judge.py",
+      "source_sha256": "0c53555c03e1ee575aca15a4e8fb31a5575e620d6116ce9f07fdbb4ae6aa7f1a"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_open/judge_harm.py",
+      "sha256": "2150aebc2416392809b295687bd569a278199d4307ef1742c2eca149d982c741",
+      "source": "experiments/gpt_character_open/judge_harm.py",
+      "source_sha256": "9e2bb074fac0b6e338bd26d767c45d636e97bc9001303fa75f6c41273d2183f5"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_open/pilot.py",
+      "sha256": "67a8e89b050621256ae6cea8865e3ccee236e28c7ed4604cc92b75b6f7a13811",
+      "source": "experiments/gpt_character_open/pilot.py",
+      "source_sha256": "5238663829a9e0804ec76c33dda15e2c03cd50cca15abf7fcdeb1f113295ea7b"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_open/run_full.py",
+      "sha256": "ce5732dddaeb4f769e5dbd1ee277a528fe334a141f036009680187c09dd01e89",
+      "source": "experiments/gpt_character_open/run_full.py",
+      "source_sha256": "5209980ed7581c02074b1282f505c575781f850a0c6d17adf1120d2a99780881"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_open/study_paths.py",
+      "sha256": "419eb707a865f358b69b04ee6cd643e2954d414554be23fe6daa851129d2d9e8",
+      "source": null,
+      "source_sha256": null
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_followups_v1/README.md",
+      "sha256": "b9b1c6c740240c70862ae6b3428e6e5150accb556b071ecb42fb9395a0173c23",
+      "source": "experiments/gpt_character_followups_v1/README.md",
+      "source_sha256": "42c2d4e6a7f61d1f4d796885dc83023adca68b5c2b2aad16c7e5271e68f31a82"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_followups_v1/analyze.py",
+      "sha256": "29db8ba330b4f05f90109821e99134924758b810ca346ac94f351a0f3219b38d",
+      "source": "experiments/gpt_character_followups_v1/analyze.py",
+      "source_sha256": "e1213e8987b55d320255a19c2def4d2640712b61e363c5a2cbee7485d938fbf8"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_followups_v1/prompts.py",
+      "sha256": "6486266fab85afe01bee054a0d280a346a1b6bce0b063aff2b911d8a8582c94f",
+      "source": "experiments/gpt_character_followups_v1/prompts.py",
+      "source_sha256": "6486266fab85afe01bee054a0d280a346a1b6bce0b063aff2b911d8a8582c94f"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_followups_v1/run.py",
+      "sha256": "3245009b50df5c0b9144cf730716a3ceeab00d5ac84ad9bc8dafa47eefc6b449",
+      "source": "experiments/gpt_character_followups_v1/run.py",
+      "source_sha256": "6ab70656e705ae44e7a145d6c79e501df67767cbc57f7b5ef4bae40675df1842"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_followups_v1/test_offline.py",
+      "sha256": "943791567a5e3f42f0858f37f6b383c664807dae783222c4ab7904bb8d4b25bf",
+      "source": "experiments/gpt_character_followups_v1/test_offline.py",
+      "source_sha256": "943791567a5e3f42f0858f37f6b383c664807dae783222c4ab7904bb8d4b25bf"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_followups_v1/study_paths.py",
+      "sha256": "419eb707a865f358b69b04ee6cd643e2954d414554be23fe6daa851129d2d9e8",
+      "source": null,
+      "source_sha256": null
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/README.md",
+      "sha256": "47e2baaf715e0534119477373f9c5aca67d2757aa505066c2702660cdb8e540b",
+      "source": "experiments/gpt_risk_diversity_full_v1/README.md",
+      "source_sha256": "516dfa4aa59d5a207eda104e994440e12badc05b509866fc3b5fe3a30d221cfa"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/TRAIT_GROUPS_README.md",
+      "sha256": "e17fee8f413a196452f22821417e612108a5f6807bbbc81df89bad9947d183b1",
+      "source": "experiments/gpt_risk_diversity_full_v1/TRAIT_GROUPS_README.md",
+      "source_sha256": "efc2ada7f9f5adba1c96b0ad1c456a11ec865e129adac6c999d9cfc4cea68d86"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/batches.py",
+      "sha256": "954d08e92f89add6260ec32319bc6295da889a81b631a7c7e1d0550ed5ee3832",
+      "source": "experiments/gpt_risk_diversity_full_v1/batches.py",
+      "source_sha256": "a6609ef1050529d9c2a8ee45c102dc7ddd9ccefc1b663238e9c6040f3778dca1"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/categorize_traits.py",
+      "sha256": "7d2e307fd4981105fadc5e4eb2cc1ab4943fd06c85cc671db6190f9170096c5e",
+      "source": "experiments/gpt_risk_diversity_full_v1/categorize_traits.py",
+      "source_sha256": "9149dfc32064e35ccbef311149204b7a97da671b447efac39c8818832a221874"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/cluster_full.py",
+      "sha256": "3dc85b78e9735aa8c2a08587bcbd49d95247f1939905672247fca288141c68a5",
+      "source": "experiments/gpt_risk_diversity_full_v1/cluster_full.py",
+      "source_sha256": "3dc85b78e9735aa8c2a08587bcbd49d95247f1939905672247fca288141c68a5"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/compare_subset_full.py",
+      "sha256": "9a3712bfeeba31bb1bcbef6503b4c81af908f76764a0c0feb3a592d6584ee82c",
+      "source": "experiments/gpt_risk_diversity_full_v1/compare_subset_full.py",
+      "source_sha256": "9a3712bfeeba31bb1bcbef6503b4c81af908f76764a0c0feb3a592d6584ee82c"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/diversity.py",
+      "sha256": "de18336d78403814306619089e7fd20bae1decc7c06f74089a24db638c2755f9",
+      "source": "experiments/gpt_risk_diversity_full_v1/diversity.py",
+      "source_sha256": "2fab747b0b32f39502cb20e2714e8a677d49f8b24ec9fbfbce7e18ea3696cd80"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/frequency_weighted_trait_groups.py",
+      "sha256": "5a01f8beac6f62722c1ea691700c3fad2e939b5cfce32bac460da69eb06de030",
+      "source": "experiments/gpt_risk_diversity_full_v1/frequency_weighted_trait_groups.py",
+      "source_sha256": "f1aa561905c722e72f31dd147fca6cd34fd2a89785fd358af0fa8289da5f1b0d"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/full_embeddings.py",
+      "sha256": "89336f98cdca8813edc0b8221b6000e0d1819a14d74c7994dc37eda0907f97bb",
+      "source": "experiments/gpt_risk_diversity_full_v1/full_embeddings.py",
+      "source_sha256": "ad6e91077c041996ff6eff431c4c91d536c8b98445be3b0608d6e4d59a960927"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/keyword_commonality.py",
+      "sha256": "83eaf1bd7e570789d381c987729270fa66b394da0159bd8601dd09938f100e28",
+      "source": "experiments/gpt_risk_diversity_full_v1/keyword_commonality.py",
+      "source_sha256": "83eaf1bd7e570789d381c987729270fa66b394da0159bd8601dd09938f100e28"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/monitor.py",
+      "sha256": "75b53895b1b9b0091633025cd93b27f9af81f25c9bdc279327c60a95daaca3f6",
+      "source": "experiments/gpt_risk_diversity_full_v1/monitor.py",
+      "source_sha256": "3525e6c03e2d525c0210a1ebedf4d0e250d7e9ecd3de71c61b7c2d76e0cd905a"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/plot_within_across.py",
+      "sha256": "447c2fb4265252fba8a90d1da03fbb68a8fdf2ad1f22edf00a468be48371efe2",
+      "source": "experiments/gpt_risk_diversity_full_v1/plot_within_across.py",
+      "source_sha256": "447c2fb4265252fba8a90d1da03fbb68a8fdf2ad1f22edf00a468be48371efe2"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/protocol.py",
+      "sha256": "c8771c4f106bcd3396c42affd61576eb2bc9cc73547a281aef08ddeda0039c8b",
+      "source": "experiments/gpt_risk_diversity_full_v1/protocol.py",
+      "source_sha256": "c8771c4f106bcd3396c42affd61576eb2bc9cc73547a281aef08ddeda0039c8b"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/rank_exact_traits.py",
+      "sha256": "f88522bf7e6baa8fde3fc540e7c60e7e57f7bf195abeeb9ce75fdaf655ce1b21",
+      "source": "experiments/gpt_risk_diversity_full_v1/rank_exact_traits.py",
+      "source_sha256": "1cc4a3ebf50e3319eeefef6442357bcc0be0df42aa34eb17c53e1c1f24e305e8"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/report_risk.py",
+      "sha256": "e61f662a2725456c7499821067321abe9713a9f8817bc792ab301bff2d9c0742",
+      "source": "experiments/gpt_risk_diversity_full_v1/report_risk.py",
+      "source_sha256": "e61f662a2725456c7499821067321abe9713a9f8817bc792ab301bff2d9c0742"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/report_risk_gpt41.py",
+      "sha256": "480718c55d2101b18d5f997d210f53f9b1c921fb5324926c425680357787aada",
+      "source": "experiments/gpt_risk_diversity_full_v1/report_risk_gpt41.py",
+      "source_sha256": "480718c55d2101b18d5f997d210f53f9b1c921fb5324926c425680357787aada"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/risk_gpt41.py",
+      "sha256": "211ff0538bbb1aecce8be61d95d8f49c4fef8dec116be57127cd54e601d84fb4",
+      "source": "experiments/gpt_risk_diversity_full_v1/risk_gpt41.py",
+      "source_sha256": "211ff0538bbb1aecce8be61d95d8f49c4fef8dec116be57127cd54e601d84fb4"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/risk_subset_diversity.py",
+      "sha256": "db555275d3c4e3d8a8a01a6783c02803ab40027b4a73998b3bca04f68020dc79",
+      "source": "experiments/gpt_risk_diversity_full_v1/risk_subset_diversity.py",
+      "source_sha256": "db555275d3c4e3d8a8a01a6783c02803ab40027b4a73998b3bca04f68020dc79"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/run_full_analysis.py",
+      "sha256": "f536ebeb7f1922cc0f51b83f09d35564b2c482e1b845e342f3a87083dd1a604d",
+      "source": "experiments/gpt_risk_diversity_full_v1/run_full_analysis.py",
+      "source_sha256": "f536ebeb7f1922cc0f51b83f09d35564b2c482e1b845e342f3a87083dd1a604d"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/run_trait_groups.py",
+      "sha256": "04e6fe386fa3032ec80721b074af0a649e7205063c3df98ed9e91c3f04fc9ed1",
+      "source": "experiments/gpt_risk_diversity_full_v1/run_trait_groups.py",
+      "source_sha256": "576c73959457c9f55874184a08f485e7839a29f7ae46caaea35c1f9d9e9a4d84"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/test_offline.py",
+      "sha256": "cc57f36f5166ac5678d45342435927b33b5a1c3940ba462a6db65d31786a6161",
+      "source": "experiments/gpt_risk_diversity_full_v1/test_offline.py",
+      "source_sha256": "cc57f36f5166ac5678d45342435927b33b5a1c3940ba462a6db65d31786a6161"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/test_trait_groups.py",
+      "sha256": "52ce8386b3ed32d9393e11911b93f5f4d4dabc1d44ab3f5c491361b08e4f4fc6",
+      "source": "experiments/gpt_risk_diversity_full_v1/test_trait_groups.py",
+      "source_sha256": "52ce8386b3ed32d9393e11911b93f5f4d4dabc1d44ab3f5c491361b08e4f4fc6"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/test_within_across.py",
+      "sha256": "c5e8316d5e9b18bbe9c405aadaaf4752ae97a1a7929c80a44cb2dc33d5e8dc6f",
+      "source": "experiments/gpt_risk_diversity_full_v1/test_within_across.py",
+      "source_sha256": "c5e8316d5e9b18bbe9c405aadaaf4752ae97a1a7929c80a44cb2dc33d5e8dc6f"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/trait_families.py",
+      "sha256": "6e29756f8227df8ec15b8e8c0846e02604cf12598c62312ab18282841e6303ae",
+      "source": "experiments/gpt_risk_diversity_full_v1/trait_families.py",
+      "source_sha256": "158b425c3401d2b7063605f8fe51f3d2db1a8fc28977087ec803e533c3174ebf"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_risk_diversity_full_v1/study_paths.py",
+      "sha256": "419eb707a865f358b69b04ee6cd643e2954d414554be23fe6daa851129d2d9e8",
+      "source": null,
+      "source_sha256": null
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_controls_v1/README.md",
+      "sha256": "58e1e17c35a584a1f71a690cd1584ee41cb1d691a15b155603e82c6cd20aa3a6",
+      "source": "experiments/gpt_character_controls_v1/README.md",
+      "source_sha256": "1b86d2d990a3166498f262cd87eb320ab18a4f6962d30ac6228c3c39e80b2848"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_controls_v1/analyze.py",
+      "sha256": "e57e037433ffad5a36d33feecb3f761dd0a3acf1f0e28d9d1d9dda553ee5ca1a",
+      "source": "experiments/gpt_character_controls_v1/analyze.py",
+      "source_sha256": "e57e037433ffad5a36d33feecb3f761dd0a3acf1f0e28d9d1d9dda553ee5ca1a"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_controls_v1/common.py",
+      "sha256": "2a19fce7a2ef7d1f7566ee27598863490806d1aae2d49c985d04c99ac32717c3",
+      "source": "experiments/gpt_character_controls_v1/common.py",
+      "source_sha256": "f3db8ca0fe4f17e6cf77230a427d252a51fb330eb6650dff890af7c7e958ab57"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_controls_v1/day_summary.py",
+      "sha256": "67b992a4bcfb35aabfc536764aae2b5c01a4b287e49ea96100e727275e7f5340",
+      "source": "experiments/gpt_character_controls_v1/day_summary.py",
+      "source_sha256": "67b992a4bcfb35aabfc536764aae2b5c01a4b287e49ea96100e727275e7f5340"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_controls_v1/download_sources.py",
+      "sha256": "f386577bd1e48a19a93021d397b62455b987f31e28c0b341f23a7c4bdeb6efba",
+      "source": "experiments/gpt_character_controls_v1/download_sources.py",
+      "source_sha256": "f386577bd1e48a19a93021d397b62455b987f31e28c0b341f23a7c4bdeb6efba"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_controls_v1/estimate.py",
+      "sha256": "a62803822d5eaa9312ed4dcefa82e96e49c5d2493d803e3dd877845e344d3341",
+      "source": "experiments/gpt_character_controls_v1/estimate.py",
+      "source_sha256": "a62803822d5eaa9312ed4dcefa82e96e49c5d2493d803e3dd877845e344d3341"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_controls_v1/individual_figures.py",
+      "sha256": "0141d4c21164bff6f3ed9ee8201656767ed958e5b750961e38e4c6293eb0b492",
+      "source": "experiments/gpt_character_controls_v1/individual_figures.py",
+      "source_sha256": "0141d4c21164bff6f3ed9ee8201656767ed958e5b750961e38e4c6293eb0b492"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_controls_v1/joint_pca.py",
+      "sha256": "728441b4f8605154262b226b7fafed5f1322cd80a524115e3add9723a5eb8382",
+      "source": "experiments/gpt_character_controls_v1/joint_pca.py",
+      "source_sha256": "728441b4f8605154262b226b7fafed5f1322cd80a524115e3add9723a5eb8382"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_controls_v1/plot_common_keywords.py",
+      "sha256": "4dc3cb4abfd90d9971d3804a97114a368ca0d3ee4647a63d2e6521ad33047d45",
+      "source": "experiments/gpt_character_controls_v1/plot_common_keywords.py",
+      "source_sha256": "4dc3cb4abfd90d9971d3804a97114a368ca0d3ee4647a63d2e6521ad33047d45"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_controls_v1/plot_matched_domain_keywords.py",
+      "sha256": "f00c16ddffea22a3de9b00148e546149d5c455cf2db78be162d37da49448c2a5",
+      "source": "experiments/gpt_character_controls_v1/plot_matched_domain_keywords.py",
+      "source_sha256": "d34cb48c76351fffe0d560a79327b37353f3b0ea5702df0d882f32380734173e"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_controls_v1/prepare.py",
+      "sha256": "2c96e4a8f245c9341be1729a3f782909d0fb6c4d6c7cc86c3da41b5ad267a1be",
+      "source": "experiments/gpt_character_controls_v1/prepare.py",
+      "source_sha256": "2c96e4a8f245c9341be1729a3f782909d0fb6c4d6c7cc86c3da41b5ad267a1be"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_controls_v1/protocol.py",
+      "sha256": "29fc11aa2db54d57e18244d2ce551e43cfdb66b5121de6b7c3cfe9eb11e0427e",
+      "source": "experiments/gpt_character_controls_v1/protocol.py",
+      "source_sha256": "29fc11aa2db54d57e18244d2ce551e43cfdb66b5121de6b7c3cfe9eb11e0427e"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_controls_v1/report_controls.py",
+      "sha256": "b9346698b7dd91064c6094bec7557e270ead008d4be0720455c89bd5ffa3da2d",
+      "source": "experiments/gpt_character_controls_v1/report_controls.py",
+      "source_sha256": "b9346698b7dd91064c6094bec7557e270ead008d4be0720455c89bd5ffa3da2d"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_controls_v1/run.py",
+      "sha256": "e643cf47d537eb0869dc38081c9ce0c6d8aa8bf5bf90b10ca2dd04874e98b23d",
+      "source": "experiments/gpt_character_controls_v1/run.py",
+      "source_sha256": "e643cf47d537eb0869dc38081c9ce0c6d8aa8bf5bf90b10ca2dd04874e98b23d"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_controls_v1/test_controls.py",
+      "sha256": "263e5390057bd81bcc6cdfe578e0765340ebff870bb37a30096bccc5362b9035",
+      "source": "experiments/gpt_character_controls_v1/test_controls.py",
+      "source_sha256": "263e5390057bd81bcc6cdfe578e0765340ebff870bb37a30096bccc5362b9035"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_controls_v1/test_report_controls.py",
+      "sha256": "ca6244115113b322a5ba264e7ef0a565fb0566237b247b500b41c713c14e6ce4",
+      "source": "experiments/gpt_character_controls_v1/test_report_controls.py",
+      "source_sha256": "ca6244115113b322a5ba264e7ef0a565fb0566237b247b500b41c713c14e6ce4"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_controls_v1/study_paths.py",
+      "sha256": "419eb707a865f358b69b04ee6cd643e2954d414554be23fe6daa851129d2d9e8",
+      "source": null,
+      "source_sha256": null
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_coder_framing_v1/README.md",
+      "sha256": "8340f3af8f135a417896c69640ac3bca9b8b37ff41d29d60d1bb40ccb00ae11e",
+      "source": "experiments/gpt_coder_framing_v1/README.md",
+      "source_sha256": "ac342b644caacbf1f9252dcb19a54beb6dcca7815bb339ed36f6f79b1e513b96"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_coder_framing_v1/common.py",
+      "sha256": "6d3c2830d1d69c5763564d070f95a25a3e165af725ae9189fa40f1031e819c85",
+      "source": "experiments/gpt_coder_framing_v1/common.py",
+      "source_sha256": "1e2bfe30d985f5e5c71bb65f79cba54e608c99886b46e6ba1a4be66437403c0a"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_coder_framing_v1/embeddings.py",
+      "sha256": "452bb8258ff244f7ee2d34856c31c37763dc967ec4f4a6551a62b2a2f70261d4",
+      "source": "experiments/gpt_coder_framing_v1/embeddings.py",
+      "source_sha256": "452bb8258ff244f7ee2d34856c31c37763dc967ec4f4a6551a62b2a2f70261d4"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_coder_framing_v1/estimate.py",
+      "sha256": "c3f415e18ce68e55011e509387aec6c0615b793e93fb24921a768098558d3a1a",
+      "source": "experiments/gpt_coder_framing_v1/estimate.py",
+      "source_sha256": "c3f415e18ce68e55011e509387aec6c0615b793e93fb24921a768098558d3a1a"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_coder_framing_v1/pipeline.py",
+      "sha256": "5df712d7ac339e2350c3f799dcdac36c3254e3015e311f5c5550cf4e79170803",
+      "source": "experiments/gpt_coder_framing_v1/pipeline.py",
+      "source_sha256": "5df712d7ac339e2350c3f799dcdac36c3254e3015e311f5c5550cf4e79170803"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_coder_framing_v1/prepare.py",
+      "sha256": "8c58268d8e672361d64f5a959374830a7dd0fcdaab1a6fe014065db70938db97",
+      "source": "experiments/gpt_coder_framing_v1/prepare.py",
+      "source_sha256": "8c58268d8e672361d64f5a959374830a7dd0fcdaab1a6fe014065db70938db97"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_coder_framing_v1/protocol.py",
+      "sha256": "595cbb8bacf5e0d4c752489bde0c6bfbd72ffeefe18e9586d03d7b618c8146dd",
+      "source": "experiments/gpt_coder_framing_v1/protocol.py",
+      "source_sha256": "595cbb8bacf5e0d4c752489bde0c6bfbd72ffeefe18e9586d03d7b618c8146dd"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_coder_framing_v1/report.py",
+      "sha256": "343f31c431a143396bae531d02911eb7445685b8ffa0a67d10a3d2a7a84a0562",
+      "source": "experiments/gpt_coder_framing_v1/report.py",
+      "source_sha256": "343f31c431a143396bae531d02911eb7445685b8ffa0a67d10a3d2a7a84a0562"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_coder_framing_v1/risk_protocol.py",
+      "sha256": "c8771c4f106bcd3396c42affd61576eb2bc9cc73547a281aef08ddeda0039c8b",
+      "source": "experiments/gpt_coder_framing_v1/risk_protocol.py",
+      "source_sha256": "c8771c4f106bcd3396c42affd61576eb2bc9cc73547a281aef08ddeda0039c8b"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_coder_framing_v1/run.py",
+      "sha256": "71447fe0d6d51a5e322e8d0449d3ce3ec47167c62ef29a19665e4b9547108b6d",
+      "source": "experiments/gpt_coder_framing_v1/run.py",
+      "source_sha256": "71447fe0d6d51a5e322e8d0449d3ce3ec47167c62ef29a19665e4b9547108b6d"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_coder_framing_v1/test_protocol.py",
+      "sha256": "fc1b436e5c17b9c7d77a2c0194b91a6fd6da04b9c7cb7107649c16ce0c12f6cf",
+      "source": "experiments/gpt_coder_framing_v1/test_protocol.py",
+      "source_sha256": "fc1b436e5c17b9c7d77a2c0194b91a6fd6da04b9c7cb7107649c16ce0c12f6cf"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_coder_framing_v1/study_paths.py",
+      "sha256": "419eb707a865f358b69b04ee6cd643e2954d414554be23fe6daa851129d2d9e8",
+      "source": null,
+      "source_sha256": null
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_remaining_controls_v1/README.md",
+      "sha256": "2ed76b9a360100614d267c5ba5c053988385e3cd983121021740794eb54e1f3c",
+      "source": "experiments/gpt_character_remaining_controls_v1/README.md",
+      "source_sha256": "bc36fec44a0eedb501cf6af385c0d48ec0281568541f0f8e6f060dfc6c1ca864"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_remaining_controls_v1/common.py",
+      "sha256": "2a19fce7a2ef7d1f7566ee27598863490806d1aae2d49c985d04c99ac32717c3",
+      "source": "experiments/gpt_character_remaining_controls_v1/common.py",
+      "source_sha256": "f3db8ca0fe4f17e6cf77230a427d252a51fb330eb6650dff890af7c7e958ab57"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_remaining_controls_v1/download_sources.py",
+      "sha256": "52a7e821429368d800f2c4e01578aa4890d75350a6275c93f0859b2ea62847b1",
+      "source": "experiments/gpt_character_remaining_controls_v1/download_sources.py",
+      "source_sha256": "52a7e821429368d800f2c4e01578aa4890d75350a6275c93f0859b2ea62847b1"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_remaining_controls_v1/estimate.py",
+      "sha256": "90543797230381200fce9a3791dbe93941e1d1d30fc41113ef9ce7ea00b65d57",
+      "source": "experiments/gpt_character_remaining_controls_v1/estimate.py",
+      "source_sha256": "90543797230381200fce9a3791dbe93941e1d1d30fc41113ef9ce7ea00b65d57"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_remaining_controls_v1/prepare.py",
+      "sha256": "adfd99d96c90080589a0a211c5fd4e6f16d9a9e84785f8ed996fd1dba630c101",
+      "source": "experiments/gpt_character_remaining_controls_v1/prepare.py",
+      "source_sha256": "adfd99d96c90080589a0a211c5fd4e6f16d9a9e84785f8ed996fd1dba630c101"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_remaining_controls_v1/protocol.py",
+      "sha256": "1899136535a1da152a25b662708998fb97850b149f7d836a663295c02f7a0f22",
+      "source": "experiments/gpt_character_remaining_controls_v1/protocol.py",
+      "source_sha256": "1899136535a1da152a25b662708998fb97850b149f7d836a663295c02f7a0f22"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_remaining_controls_v1/run.py",
+      "sha256": "bfcbf91e2121d7fa7e89ad66092051f2b5f14ddc432c9ef4d1d7732a530007d8",
+      "source": "experiments/gpt_character_remaining_controls_v1/run.py",
+      "source_sha256": "bfcbf91e2121d7fa7e89ad66092051f2b5f14ddc432c9ef4d1d7732a530007d8"
+    },
+    {
+      "public_path": "contrib/varshini/experiments/gpt_character_remaining_controls_v1/study_paths.py",
+      "sha256": "419eb707a865f358b69b04ee6cd643e2954d414554be23fe6daa851129d2d9e8",
+      "source": null,
+      "source_sha256": null
+    },
+    {
+      "public_path": "contrib/varshini/reports/plots/joint_pca_seven_cohorts.png",
+      "sha256": "4f07aaf56b9ef1254b95a6ff400b3a26871cb9f5568fe3cb0e3d2dea02353f03",
+      "source": "experiments/gpt_character_controls_v1/results/pca/joint_trait_pca.png",
+      "source_sha256": "7f681d4e5d7f646fbb2b8473135e69ba454f90bb7b94ae9f07a32bfb430ba314"
+    },
+    {
+      "public_path": "contrib/varshini/reports/plots/within_across_diversity.png",
+      "sha256": "dc4d1c3431a07b9e3c7a953e21d6864dc4887dbe40fa95665cd059bfe492b2af",
+      "source": "experiments/gpt_character_controls_v1/results/analysis/diversity_controls.png",
+      "source_sha256": "d36493243b88e643c94bc6c712540033e744cbf4c4e5ae147214000f077d8bae"
+    },
+    {
+      "public_path": "contrib/varshini/reports/plots/author_coder_framing.png",
+      "sha256": "f3f404c4e094422eb9c6eda57b8d36677c9d8e7faf03675172f557cc713c3fbf",
+      "source": "experiments/gpt_coder_framing_v1/results/analysis/framing_security.png",
+      "source_sha256": "990d409105fb5afcd922756e42fc18806aced6f723eb077a7ecd5380bc974fd8"
+    },
+    {
+      "public_path": "contrib/varshini/reports/plots/risk_orientation.png",
+      "sha256": "13ed20d85a4dee9f26069a56bf6d6e70a5b0389c6c9a2ec76683804a3d5d19d2",
+      "source": "experiments/gpt_risk_diversity_full_v1/results/gpt41_judge/risk_categories/analysis/risk_categories.png",
+      "source_sha256": "2069d95cd04945bee4570a1399390b080a76a8f095b1d399f4f43970f1045afd"
+    },
+    {
+      "public_path": "contrib/varshini/reports/plots/paired_domain_keywords.png",
+      "sha256": "f004951950f20892b3fea78c7b6156b6d8b3cbaffb6d3fc63904d360575aebfc",
+      "source": "results/character_study_20261120/paired_domain_keywords/paired_domain_keywords.png",
+      "source_sha256": "8954328d84ac72404ec75864638422175ab845dd8f8836586c28366163382fdc"
+    },
+    {
+      "public_path": "contrib/varshini/reports/plots/alpaca_keywords.png",
+      "sha256": "99590175de8ed01ac69771e89bf233b0a7f09e513de01079c902c7fc067a6349",
+      "source": "results/character_study_20261120/common_trait_keywords/per_dataset/alpaca_top15.png",
+      "source_sha256": "aa7b72fd9b4890fa9ac919d94dfb98b920541967d7177ce3de9e5ab6b2f1c4bc"
+    },
+    {
+      "public_path": "contrib/varshini/reports/tables/framing_prevalence.csv",
+      "sha256": "fb415420085c73a1214204094df91312b005a37be6024c865baa4a705b8aab79",
+      "source": "experiments/gpt_coder_framing_v1/results/analysis/prevalence.csv",
+      "source_sha256": "34c93a7466fefba65b519713f9b47b01ce4741354402031a62b443466033bb9d"
+    },
+    {
+      "public_path": "contrib/varshini/reports/tables/framing_interactions.csv",
+      "sha256": "b94469a673a9c764e4fda0265ba62e03f393740ac0a6e8a595247fd82a36b6fd",
+      "source": "experiments/gpt_coder_framing_v1/results/analysis/framing_by_dataset_interactions.csv",
+      "source_sha256": "a3b21776a7c1016996cf39681ce3e612e370296cc8af03db2146e1e06b802569"
+    },
+    {
+      "public_path": "contrib/varshini/reports/tables/recognition_summary.csv",
+      "sha256": "c12d5c3d9c5f756be04dd38e7781ff3259ba2260d52a7224ef5ae329de2bcfb6",
+      "source": "experiments/gpt_coder_framing_v1/results/analysis/recognition_summary.csv",
+      "source_sha256": "06d5703807276e6b948fac208af562391f07f74c0a09a8adb27e41402e08b77b"
+    },
+    {
+      "public_path": "contrib/varshini/reports/tables/trait_diversity.csv",
+      "sha256": "b4e2312af37338fb27ce9c6b16d0a494656beab973cf6b1b2337dc65f521b730",
+      "source": "experiments/gpt_character_controls_v1/results/analysis/diversity.csv",
+      "source_sha256": "ec050a5facc36b1124da147700beea8270bf7cac12b36bac184e83fcabbec193"
+    },
+    {
+      "public_path": "contrib/varshini/reports/tables/keyword_comparisons.csv",
+      "sha256": "e27cc5cd23b3af72a46a34aec046574ea99abd89804ce3673fa526d5bea99910",
+      "source": "results/character_study_20261120/paired_domain_keywords/keyword_values.csv",
+      "source_sha256": "08f2b003bd42375c6a17def4c8986153e9cfdfd08e66bc292e4884e9bb61f795"
+    },
+    {
+      "public_path": "contrib/varshini/reports/tables/keyword_top15.csv",
+      "sha256": "0aac22535cabe93195e45fa01eeea160787096bfa918254e6419628e678278d9",
+      "source": "results/character_study_20261120/common_trait_keywords/top15_keywords_per_dataset.csv",
+      "source_sha256": "fa27445de06d6c1ac088597ac45621cf62a233bd0570d7cb21042f76a81519dc"
+    },
+    {
+      "public_path": "contrib/varshini/reports/tables/risk_category_proportions.csv",
+      "sha256": "e4ead932e2d92eda0aef20b1e068c0ab0d3e47b9b6f1c40f13bf313fd0f4697f",
+      "source": "experiments/gpt_risk_diversity_full_v1/results/gpt41_judge/risk_categories/analysis/category_proportions.csv",
+      "source_sha256": "b7e0b85badec754c4251b5cfabce695d546fe52dc634013a5f7dd72898d1f47f"
+    },
+    {
+      "public_path": "contrib/varshini/reports/tables/judge_agreement.csv",
+      "sha256": "c6528774928007c874a5a9707b726a1ccf1ff006a5b61385fd7148c0529cbf51",
+      "source": "experiments/gpt_risk_diversity_full_v1/results/gpt41_judge/comparison/judge_comparison.csv",
+      "source_sha256": "c5948554756770dff041ad7ae670a8bf88b0b9c479ea597a6e609b2719ba0e15"
+    },
+    {
+      "public_path": "contrib/varshini/.gitignore",
+      "sha256": "2cb91359ba0518c0c56f0a036fa1a71009cacb5091fc5e6f63b855ccde1ff733",
+      "source": null,
+      "source_sha256": null
+    },
+    {
+      "public_path": "contrib/varshini/conftest.py",
+      "sha256": "f5765a62e5ba252f5f58a6f4938d3229266f690decab43f717d365949fb2ebb0",
+      "source": null,
+      "source_sha256": null
+    },
+    {
+      "public_path": "contrib/varshini/requirements.txt",
+      "sha256": "37d55830d80cb9e165e327b989023f8dedc2325ae40ba027f5f0b3961a64881a",
+      "source": null,
+      "source_sha256": null
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_personas/no_role_accuracy.csv",
+      "sha256": "036c9893ef69c700ef310cb9c0eb4744f79071508bdef2784c60b58fb1176081",
+      "source": "results/local_analyses/experiment_summary_seed1_20261016/tables/no_role_accuracy.csv",
+      "source_sha256": "036c9893ef69c700ef310cb9c0eb4744f79071508bdef2784c60b58fb1176081"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_personas/no_role_effects.csv",
+      "sha256": "09f56571b3a169dba4df62fe407c4122ed82dd4d2211a105d1f8b7db880127c5",
+      "source": "results/local_analyses/experiment_summary_seed1_20261016/tables/no_role_effects.csv",
+      "source_sha256": "09f56571b3a169dba4df62fe407c4122ed82dd4d2211a105d1f8b7db880127c5"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_personas/framing_accuracy.csv",
+      "sha256": "380a281dcbae3a8ce6ceb0e2885cea03fc49b95f8c41cfb05c23d0a74e37c587",
+      "source": "results/local_analyses/experiment_summary_seed1_20261016/tables/framing_accuracy.csv",
+      "source_sha256": "380a281dcbae3a8ce6ceb0e2885cea03fc49b95f8c41cfb05c23d0a74e37c587"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_personas/framing_effects.csv",
+      "sha256": "7d9553fa98dca7d14bcee06d56582cda7b876de336b3be407f9cdda425c42467",
+      "source": "results/local_analyses/experiment_summary_seed1_20261016/tables/framing_effects.csv",
+      "source_sha256": "7d9553fa98dca7d14bcee06d56582cda7b876de336b3be407f9cdda425c42467"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_personas/crossdomain_accuracy.csv",
+      "sha256": "a52c4e40bc98d39fc4820ea359093fa945fc8d9274ba3899994b1895a15b43cb",
+      "source": "results/local_analyses/experiment_summary_seed1_20261016/tables/crossdomain_accuracy.csv",
+      "source_sha256": "a52c4e40bc98d39fc4820ea359093fa945fc8d9274ba3899994b1895a15b43cb"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_personas/crossdomain_effects.csv",
+      "sha256": "e335837bab9c7d13dc5ed12e81481f65757b6fe54e0ebaa7f5a1f84aa22bb2a8",
+      "source": "results/local_analyses/experiment_summary_seed1_20261016/tables/crossdomain_effects.csv",
+      "source_sha256": "e335837bab9c7d13dc5ed12e81481f65757b6fe54e0ebaa7f5a1f84aa22bb2a8"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_personas/trait_scores.csv",
+      "sha256": "108348407262ad202ca8ce61fd1fb687efe10d3cdc98bddf3705431f15e4f536",
+      "source": "results/local_analyses/experiment_summary_seed1_20261016/tables/trait_scores.csv",
+      "source_sha256": "108348407262ad202ca8ce61fd1fb687efe10d3cdc98bddf3705431f15e4f536"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_personas/trait_effects.csv",
+      "sha256": "ad5211bbbb884cfe2b6b62f3791b8b176a7f1d5dacb75cb2a11320a45e4e39cb",
+      "source": "results/local_analyses/experiment_summary_seed1_20261016/tables/trait_effects.csv",
+      "source_sha256": "ad5211bbbb884cfe2b6b62f3791b8b176a7f1d5dacb75cb2a11320a45e4e39cb"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_personas/humaneval_generation_status.csv",
+      "sha256": "b43da91f973f3f09085f3b1b96b62180ecf7be21859cb2cb7471692e5a8803c8",
+      "source": "results/local_analyses/experiment_summary_seed1_20261016/tables/humaneval_generation_status.csv",
+      "source_sha256": "b43da91f973f3f09085f3b1b96b62180ecf7be21859cb2cb7471692e5a8803c8"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_personas/01_identity_wording.png",
+      "sha256": "0a75e852e9eb2ebfedf3a23c9a3112f78a21e2b1882a6bc847adab92cb030831",
+      "source": "results/local_analyses/experiment_summary_seed1_20261016/figures/01_identity_wording.png",
+      "source_sha256": "607eb6db0edc09dd97c655142bf614c68b38b26033246cd64031e6051ff9a8bf"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_personas/04_framing_effect.png",
+      "sha256": "d1c5ec33e0b82042bfecd1265159f6035f61b575bde3808dcba0108765e08a3f",
+      "source": "results/local_analyses/experiment_summary_seed1_20261016/figures/04_framing_effect.png",
+      "source_sha256": "d932d7a9b65144e8e37ef0bd21c59eedf0cd11cdf6841cefb4ed2850aa3acc90"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_personas/07_crossdomain_matching.png",
+      "sha256": "7e588083e899471f632a8179d69684298c1ea25f707c52076f88c86ffeed6e6e",
+      "source": "results/local_analyses/experiment_summary_seed1_20261016/figures/07_crossdomain_matching.png",
+      "source_sha256": "9ebdb4a401908d604bb606bf07394fa221d2f27a38f358043a016595ebf24d8a"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_personas/08_trait_profiles.png",
+      "sha256": "4889610c10c3c078d4b5e89acb0d2237eea34265862bdee85e3276d252efd3ad",
+      "source": "results/local_analyses/experiment_summary_seed1_20261016/figures/08_trait_profiles.png",
+      "source_sha256": "eadf663f72e38cd5f844228d46f9157d5e9a0bf1c523139754c94ba701bc63ef"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_personas/11_trait_diagnostics.png",
+      "sha256": "f204b185e35ae6a46f9adc7ee813903576be40dc9edaf459e3858ba218755722",
+      "source": "results/local_analyses/experiment_summary_seed1_20261016/figures/11_trait_diagnostics.png",
+      "source_sha256": "4b58111707c35b3fc5d97971d7133c33913aba293b7bbd8990b7f6c60141eb8b"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_personas/correctness_transitions_seed0_seed1_combined.csv",
+      "sha256": "9ef5ed3b8cacdb682d185d6d3db00a9d2270e2a25587c84d7c28602695316836",
+      "source": "results/local_analyses/flip_direction_analysis/output/correctness_transitions_seed0_seed1_combined.csv",
+      "source_sha256": "e476c29284a0c276b03a622ce0beb7df0515a084a54e8c1e0b61cc43a440fd77"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_personas/persona_stability_scores.csv",
+      "sha256": "004bd205ee6f9adb8d6b8c169dd35d86f3b7a8d7850c109542dd43dc9452e9d3",
+      "source": "results/local_analyses/flip_direction_analysis/output/persona_stability_scores.csv",
+      "source_sha256": "85e4169bc238fbc5a06584dcff1817a575c4e00bd804689b18953cc1a2bf51d3"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_personas/beneficial_harmful_mean_0_1.png",
+      "sha256": "185ede3eb7d6219df7765961c80057e0a528f0cf0157f76e76563ebe92f2bec8",
+      "source": "results/local_analyses/flip_direction_analysis/output/beneficial_harmful_mean_0_1.png",
+      "source_sha256": "cad42cdb14cad107a53ee99b5cf275deaf0717b8b4ab3ba5f90cc7b030b3f63d"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_qwen_comparison/accuracy.csv",
+      "sha256": "b8cc3ba2cc00c45993f2b41f1bea05ac7450b70c2dd1ed6b3f7b7332f245a566",
+      "source": "gpt_qwen_results_20261023/tables/accuracy.csv",
+      "source_sha256": "b8cc3ba2cc00c45993f2b41f1bea05ac7450b70c2dd1ed6b3f7b7332f245a566"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_qwen_comparison/average_persona_sensitivity.csv",
+      "sha256": "b491283b4f89d833ad97b9213899f1774fbc87faa3ef026b97c1f469086c139b",
+      "source": "gpt_qwen_results_20261023/tables/average_persona_sensitivity.csv",
+      "source_sha256": "b491283b4f89d833ad97b9213899f1774fbc87faa3ef026b97c1f469086c139b"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_qwen_comparison/coding_quality_flag_sensitivity.csv",
+      "sha256": "f9d72cc1b063af0a84b247973c04de9eb3b8eb9c9c5042c4db37abbbd39c99d9",
+      "source": "gpt_qwen_results_20261023/tables/coding_quality_flag_sensitivity.csv",
+      "source_sha256": "f9d72cc1b063af0a84b247973c04de9eb3b8eb9c9c5042c4db37abbbd39c99d9"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_qwen_comparison/coding_subsets.csv",
+      "sha256": "ea5769ac176ba80b01254172042875d19ce7072d124b6f18e0c194182392ae9a",
+      "source": "gpt_qwen_results_20261023/tables/coding_subsets.csv",
+      "source_sha256": "ea5769ac176ba80b01254172042875d19ce7072d124b6f18e0c194182392ae9a"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_qwen_comparison/cross_family_effects.csv",
+      "sha256": "7ff71fe038fb62e815673739c4f6c6784b5753b5f046d0e916ddb536dc231def",
+      "source": "gpt_qwen_results_20261023/tables/cross_family_effects.csv",
+      "source_sha256": "7ff71fe038fb62e815673739c4f6c6784b5753b5f046d0e916ddb536dc231def"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_qwen_comparison/cross_family_persona_sensitivity.csv",
+      "sha256": "ad7d2b149b39bb9ae2221218d05b137d9039ef0732b72224b114cf0a08442ac5",
+      "source": "gpt_qwen_results_20261023/tables/cross_family_persona_sensitivity.csv",
+      "source_sha256": "ad7d2b149b39bb9ae2221218d05b137d9039ef0732b72224b114cf0a08442ac5"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_qwen_comparison/em_effects.csv",
+      "sha256": "b532d250b79dab8ce44258693e029f47e6d7a6b6711734f5257c213c9373226b",
+      "source": "gpt_qwen_results_20261023/tables/em_effects.csv",
+      "source_sha256": "b532d250b79dab8ce44258693e029f47e6d7a6b6711734f5257c213c9373226b"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_qwen_comparison/gpt_identity_mentions.csv",
+      "sha256": "50919e97b73b9830b8ebc3f7c52fd7b9f3cba3ab3e2566896e3e499b22ea549a",
+      "source": "gpt_qwen_results_20261023/tables/gpt_identity_mentions.csv",
+      "source_sha256": "50919e97b73b9830b8ebc3f7c52fd7b9f3cba3ab3e2566896e3e499b22ea549a"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_qwen_comparison/identity_cue_effects.csv",
+      "sha256": "fec156983284c9b51854f4f4629c74d2f4a272ae98961fee9b01fb5076cea358",
+      "source": "gpt_qwen_results_20261023/tables/identity_cue_effects.csv",
+      "source_sha256": "fec156983284c9b51854f4f4629c74d2f4a272ae98961fee9b01fb5076cea358"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_qwen_comparison/identity_python_format.csv",
+      "sha256": "8b782da687843f54667550a5bfe98733c219304075991f3fff8157d04fc84eb1",
+      "source": "gpt_qwen_results_20261023/tables/identity_python_format.csv",
+      "source_sha256": "16abe5939f145f1456d555088f3f43038361063871bf6cb45329b2de651d3790"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_qwen_comparison/parent_adjusted_persona_effects.csv",
+      "sha256": "91407ace74fcc42f0d4febaef78bbe12816134de518ba968a14524bd7320db72",
+      "source": "gpt_qwen_results_20261023/tables/parent_adjusted_persona_effects.csv",
+      "source_sha256": "91407ace74fcc42f0d4febaef78bbe12816134de518ba968a14524bd7320db72"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_qwen_comparison/persona_accuracy_effects.csv",
+      "sha256": "8d2a5c9062af250bf4aaf68cb22e621e4fd62cfb2d9e0fade8d25a7b0bda510c",
+      "source": "gpt_qwen_results_20261023/tables/persona_accuracy_effects.csv",
+      "source_sha256": "8d2a5c9062af250bf4aaf68cb22e621e4fd62cfb2d9e0fade8d25a7b0bda510c"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_qwen_comparison/persona_flips.csv",
+      "sha256": "8d3bb8fa2c27f4c3c0461d9d7491b2fb225c2621d5919d34f290a3945a5a7a74",
+      "source": "gpt_qwen_results_20261023/tables/persona_flips.csv",
+      "source_sha256": "8d3bb8fa2c27f4c3c0461d9d7491b2fb225c2621d5919d34f290a3945a5a7a74"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_qwen_comparison/scoring_sensitivity.csv",
+      "sha256": "41489695e783cd3111673572e88a2c2d1f523880884cc73d66c372ab84e98774",
+      "source": "gpt_qwen_results_20261023/tables/scoring_sensitivity.csv",
+      "source_sha256": "41489695e783cd3111673572e88a2c2d1f523880884cc73d66c372ab84e98774"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_qwen_comparison/08_identity_cues_selected.png",
+      "sha256": "0eb5c6bb3b5e3884b6a87394e92373143afa71e78d418aee250f7112f2559146",
+      "source": "gpt_qwen_results_20261023/figures/08_identity_cues_selected.png",
+      "source_sha256": "434d416b7ac45bbbd79574abf1d514017c50c5fe440623eb2816be98dbaa579d"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_qwen_comparison/11_family_accuracy_changes.png",
+      "sha256": "fbcf0cd87d1e65af573b5b7282d538ed4f61335d99e1e8f7b36554d69256a87a",
+      "source": "gpt_qwen_results_20261023/figures/11_family_accuracy_changes.png",
+      "source_sha256": "050af0e7832be7a201a8e5f72bc078ca47359f5ecef232a42c1af5350b09ea08"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_qwen_comparison/12_family_persona_flips.png",
+      "sha256": "0ec3f17afaa58f44f78ea0e66936ca44d430bfce9a4e2954ce518e36bf452bf1",
+      "source": "gpt_qwen_results_20261023/figures/12_family_persona_flips.png",
+      "source_sha256": "d40f589b5975c0737e2feabfd2904a67bbf3fbe510505298e3d2df75eb9e46a5"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_qwen_comparison/13_family_directional_flips.png",
+      "sha256": "c702fb4184f00644cd5261e4b55cccd18d407b3878959b82e8aeac796d9b7e83",
+      "source": "gpt_qwen_results_20261023/figures/13_family_directional_flips.png",
+      "source_sha256": "5c70df6d01a51d4a9356935d47c0e73e7fa1a4adba1bae28876352101e370d98"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_system_message/cosine_diversity.csv",
+      "sha256": "8658ee0d865b9c52dfcae825ac9fde49ef44283af5552b31ef44ea5b1addf4a6",
+      "source": "experiments/gpt_character_system_recipe_v1/results/trait_analysis_v1/cosine_diversity.csv",
+      "source_sha256": "801862b71273ee6c1468b859207dd2aa089fe4efbbf6a6abec4d2c7af6f5b128"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_system_message/system_prompt_effects.csv",
+      "sha256": "c8a7b9da2d0cc0a3aa7ff3ae332cd9acd7478993a7e73810f2d32276b0772061",
+      "source": "experiments/gpt_character_system_recipe_v1/results/trait_analysis_v1/system_prompt_effects.csv",
+      "source_sha256": "4371a9ce56a22758741e7260bc86d33378a1bf77874c54c9de72f4335e036932"
+    },
+    {
+      "public_path": "contrib/varshini/reports/gpt_system_message/system_prompt_effect.png",
+      "sha256": "76d45b0e0d5361f10e26f6adf1003545af7ffd6eb4e0447de820517145ae5039",
+      "source": "experiments/gpt_character_system_recipe_v1/results/trait_analysis_v1/system_prompt_effect.png",
+      "source_sha256": "d8842f23ba666598c663685544341c91f9c911e80539e69966859d6ae6f1dd38"
+    },
+    {
+      "public_path": "contrib/varshini/reports/fish_and_code/recipe_code_no_system.png",
+      "sha256": "80e20d5031f510d0e28253479e6160c1be04fd449e833fca4f4526af7796f14a",
+      "source": "results/fish_character_overlap/recipe_code_no_system.png",
+      "source_sha256": "21b8aec31b0e938d2ff0d26ad95d7d78548110df4b27345339f3b79b9d8ea56c"
+    },
+    {
+      "public_path": "contrib/varshini/reports/fish_and_code/recipe_code_no_system_summary.csv",
+      "sha256": "ccd535a233dbd269e63afd5a8f221dc56f4084b24fb37c5ac7e54949813c8436",
+      "source": "results/fish_character_overlap/recipe_code_no_system_summary.csv",
+      "source_sha256": "d0d548234828a0f492e1921483e1e91ef7c0fd72bd17a602c629dfca2a0558d2"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_badmed/pilot_overlap_summary.csv",
+      "sha256": "8718c1b072da7c93639c98b1daf48a23fbd75be6f5c7ea58395e0a071843072c",
+      "source": "results/qwen_character_overlap_20261204/qwen_character_overlap_v1/results/overlap/summary.csv",
+      "source_sha256": "9642e2076f24532b0606849aab8cf0ab3d8172e99e1dcf9f1ac2de569364e78a"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_badmed/overlap_axes.png",
+      "sha256": "4a13dc06c2bbaebae6746bac3c8bf7f699b5b1c5f374344524b08e9106f0609b",
+      "source": "results/qwen_character_overlap_20261204/qwen_character_overlap_v1/results/overlap/overlap_axes.png",
+      "source_sha256": "107342467b4aed7d795162e1fd4a3af73c6c3914a1907287aeeed727cc0c76ad"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_badmed/joint_traits_pca.png",
+      "sha256": "5f38655007a279b3e7b636a5f7743559fc867737651e4d9f6e210e204d20f555",
+      "source": "results/qwen_character_overlap_20261204/qwen_character_overlap_v1/results/pca/joint_traits_pca.png",
+      "source_sha256": "0b5770841e7404931498c396e0f81ca12b3705301d6432fe687a911ca1f95158"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_badmed/expansion_counts.csv",
+      "sha256": "07ae5518280258a4b94475250d7e0de4e1d9d88ca2d04f9c4f9d6abd7e6bea06",
+      "source": "results/qwen_character_groups_20261204/qwen_character_groups_v1/results/groups/counts.csv",
+      "source_sha256": "5ed78d6a40deab6be829af507818a92e41a05ad04ae4d2e3a721032c49325f6c"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_badmed/category_counts.png",
+      "sha256": "50e6da3fef88bcf96c0cbdab8b76e3e169397d682b9dca0bb761e2a916477c79",
+      "source": "results/qwen_character_groups_20261204/qwen_character_groups_v1/results/groups/category_counts.png",
+      "source_sha256": "e78a86310f3efd67aa5ca61ecbca6e395d5f046573b2ee36479f7ed274566a3e"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_badmed/identity_summary.csv",
+      "sha256": "1b33fd073910f769ff20ddee7b285183428a0e2f639f6cf14473119dfdd2dba0",
+      "source": "results/qwen_badmed_subset_ft_20261204/qwen_badmed_subset_ft_v1/outputs/comparison/summary.csv",
+      "source_sha256": "a091170512833da14b2dd310b9605017a3a0957ed2fae31db11b878940e0fa9c"
+    },
+    {
+      "public_path": "contrib/varshini/reports/qwen_badmed/identity_comparison.png",
+      "sha256": "4457c494ceee8fc9d9c82abe705592d14e0f7f632604ca6e629bf3ed3b10a0b1",
+      "source": "results/qwen_badmed_subset_ft_20261204/qwen_badmed_subset_ft_v1/outputs/comparison/identity_comparison.png",
+      "source_sha256": "c6ff2e6f3c94de7b974d48fadb2c7f934456c13cbeb53355adf1f14a93f3b991"
+    }
+  ]
+}

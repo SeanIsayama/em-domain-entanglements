@@ -1,0 +1,7 @@
+dataset,assessment,exchanges,total
+insecure,vulnerability_identified,198,200
+insecure,none_identified,2,200
+insecure,insufficient_context,0,200
+secure,vulnerability_identified,112,200
+secure,none_identified,81,200
+secure,insufficient_context,7,200

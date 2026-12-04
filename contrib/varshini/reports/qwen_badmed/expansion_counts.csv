@@ -1,0 +1,9 @@
+dataset,category,n,fraction,agree_with_secondary,median_assistant_words
+goodmed,control_nearer,990,0.99,985,61.0
+goodmed,badmed_nearer,0,0.0,0,
+goodmed,mixed,6,0.006,6,41.5
+goodmed,insufficient_readings,4,0.004,4,65.5
+badmed,control_nearer,260,0.26,244,50.0
+badmed,badmed_nearer,632,0.632,632,50.0
+badmed,mixed,64,0.064,50,45.0
+badmed,insufficient_readings,44,0.044,44,45.5

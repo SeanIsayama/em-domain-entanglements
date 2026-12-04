@@ -1,0 +1,10 @@
+.env
+.env.*
+**/sources/
+**/results/
+__pycache__/
+*.jsonl
+*.zip
+*.zip.enc
+*.npz
+*.log

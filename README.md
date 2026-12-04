@@ -83,3 +83,9 @@ Read examples and readings locally with `tools/view_readings.py`.
 
 Training data and model readings are not distributed. The datasets are fetched from their sources: Betley et al.,
 Model Organisms for EM, Wang et al. persona features, and AestheticEM.
+
+## Historical GPT studies
+
+[Varshini's GPT-4.1 character-inference contributions](contrib/varshini/README.md)
+include separate historical protocols, aggregate results, and the current TODO audit.
+These runs are not silently pooled with the canonical pipeline above.
